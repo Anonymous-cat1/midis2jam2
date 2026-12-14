@@ -62,7 +62,7 @@ jobs:
 
       - name: Rename outputs
         run: |
-          VERSION=$(grep -oP 'val appVersionName: String = "\K[^" ]+' app/build.gradle.kts)
+          VERSION=$(grep -oP 'val appVersionName: String = "\K[^"]+' app/build.gradle.kts)
           mkdir -p android
           cp app/build/outputs/apk/release/app-release.apk "android/midis2jam2-android-$VERSION.apk"
           cp app/build/outputs/bundle/release/app-release.aab "android/midis2jam2-android-$VERSION.aab"
